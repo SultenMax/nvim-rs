@@ -1,4 +1,12 @@
-#!/usr/bin/env python
+#!/def get_api_info(nvim):
+    """
+    Call the neovim binary to get the api info
+    """
+    args = [nvim, '--api-info']
+    info = subprocess.check_output(args)
+    return decutf8(msgpack.unpackb(info))
+
+/bin/env python
 """
 Rust code generator, based on neovim-qt generator
 """
